@@ -1,20 +1,10 @@
 name: Yoe Distro CI
 
-on:
-  # Trigger the workflow on push or pull request,
-  # but only for the master branch
-  push:
-    branches:
-      - master
-      - dunfell
-  pull_request:
-    branches:
-      - master
-      - dunfell
+on: push
 jobs:
   build:
     name: Yoe Build
-    runs-on: [self-hosted, Linux]
+    runs-on: puzl-ubuntu-latest
     timeout-minutes: 720
     steps:
       - name: Checkout
